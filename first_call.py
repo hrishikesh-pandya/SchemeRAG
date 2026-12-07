@@ -6,13 +6,17 @@ load_dotenv()
 
 client = SarvamAI(api_subscription_key=os.getenv("SARVAM_API_KEY"))
 MODEL="sarvam-105b"
+QUESTION="Mai ek 22 varsh ka B. Tech chhatra hu, mujhe kaunsi schemes mil sakti hai?"
+
 response = client.chat.completions(
     model=MODEL,
-    messages=[
-        {"role": "user", "content": "PM-Kisan योजना के बारे में दो वाक्यों में बताइए।" }
-    ],
+    messages=[{"role": "user", "content": QUESTION}],
     temperature=0.5,
-    max_tokens=1000,
+    reasoning_effort=None,
+    max_tokens=3000,
 )
+choice = response.choices[0]
 
-print(response.choices[0].message.content)
+if choice.finish_reason != "stop":
+    print("WARNING: reply may be cut off:", choice.finish_reason)
+print(choice.message.content)
