@@ -22,32 +22,32 @@ Scheme Scope: Finance, Banking, Agriculture, MSME, welfare, energy, education, e
 19	Soil Health Card Scheme     https://soilhealth.dac.gov.in/?utm_source=chatgpt.com
 20	National Agriculture Market (e-NAM)	https://enam.gov.in/?utm_source=chatgpt.com
 21	Pradhan Mantri Krishi Sinchai Yojana (PMKSY)	https://pmksy.gov.in/?utm_source=chatgpt.com
-22	Pradhan Mantri Matsya Sampada Yojana (PMMSY)	
-23	PM Formalisation of Micro Food Processing Enterprises Scheme (PMFME)	
-24	Pradhan Mantri Awas Yojana – Gramin (PMAY-G)	
-25	Pradhan Mantri Gram Sadak Yojana (PMGSY)	
-26	Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM)	
-27	Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)	
-28	National Social Assistance Programme (NSAP)	
-29	Jal Jeevan Mission	
-30	PM POSHAN Scheme	
-31	Samagra Shiksha Abhiyan	
-32	PM SHRI Schools Scheme	
-33	National Scholarship Portal	
-34	Pradhan Mantri Uchchatar Shiksha Abhiyan (PM-USHA)	
-35	Pradhan Mantri Kaushal Vikas Yojana (PMKVY)	
-36	National Career Service (NCS)	
-37	Startup India Initiative	
-38	Prime Minister's Employment Generation Programme (PMEGP)	
-39	PM Surya Ghar: Muft Bijli Yojana	
-40	UJALA Scheme	
-41	Pradhan Mantri Sahaj Bijli Har Ghar Yojana (Saubhagya)	
-42	Atal Mission for Rejuvenation and Urban Transformation (AMRUT)	
-43	Smart Cities Mission	
-44	National Health Mission (NHM)	
-45	PM Ayushman Bharat Health Infrastructure Mission (PM-ABHIM)	
-46	Pradhan Mantri Matru Vandana Yojana (PMMVY)	
-47	Beti Bachao Beti Padhao Scheme	
-48	POSHAN Abhiyaan	
-49	Namami Gange Programme	
-50	Atal Bhujal Yojana	
+22	Pradhan Mantri Matsya Sampada Yojana (PMMSY)	https://pmmsy.dof.gov.in/?utm_source=chatgpt.com
+23	PM Formalisation of Micro Food Processing Enterprises Scheme (PMFME)	https://pmfme.mofpi.gov.in/?utm_source=chatgpt.com
+24	Pradhan Mantri Awas Yojana – Gramin (PMAY-G)	https://pmayg.nic.in/?utm_source=chatgpt.com
+25	Pradhan Mantri Gram Sadak Yojana (PMGSY)	https://pmgsy.nic.in/?utm_source=chatgpt.com
+26	Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY-NRLM)	https://aajeevika.gov.in/?utm_source=chatgpt.com
+27	Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)	https://ddugky.gov.in/?utm_source=chatgpt.com
+28	National Social Assistance Programme (NSAP)	https://nsap.nic.in/?utm_source=chatgpt.com
+29	Jal Jeevan Mission	https://jaljeevanmission.gov.in/?utm_source=chatgpt.com
+30	PM POSHAN Scheme	https://pmposhan.education.gov.in/?utm_source=chatgpt.com
+31	Samagra Shiksha Abhiyan	https://samagra.education.gov.in/?utm_source=chatgpt.com
+32	PM SHRI Schools Scheme	https://pmshrischools.education.gov.in/?utm_source=chatgpt.com
+33	National Scholarship Portal	https://scholarships.gov.in/?utm_source=chatgpt.com
+34	Pradhan Mantri Uchchatar Shiksha Abhiyan (PM-USHA)	https://www.education.gov.in/?utm_source=chatgpt.com
+35	Pradhan Mantri Kaushal Vikas Yojana (PMKVY)	https://www.skillindiadigital.gov.in/?utm_source=chatgpt.com
+36	National Career Service (NCS)	https://www.ncs.gov.in/?utm_source=chatgpt.com
+37	Startup India Initiative	https://www.startupindia.gov.in/?utm_source=chatgpt.com
+38	Prime Minister's Employment Generation Programme (PMEGP)	https://www.kviconline.gov.in/pmegpeportal/?utm_source=chatgpt.com
+39	PM Surya Ghar: Muft Bijli Yojana	https://pmsuryaghar.gov.in/?utm_source=chatgpt.com
+40	UJALA Scheme	https://eeslindia.org/?utm_source=chatgpt.com
+41	Pradhan Mantri Sahaj Bijli Har Ghar Yojana (Saubhagya)	https://powermin.gov.in/?utm_source=chatgpt.com
+42	Atal Mission for Rejuvenation and Urban Transformation (AMRUT)	https://amrut.gov.in/?utm_source=chatgpt.com
+43	Smart Cities Mission	https://smartcities.gov.in/?utm_source=chatgpt.com
+44	National Health Mission (NHM)	https://nhm.gov.in/?utm_source=chatgpt.com
+45	PM Ayushman Bharat Health Infrastructure Mission (PM-ABHIM)	https://mohfw.gov.in/?utm_source=chatgpt.com
+46	Pradhan Mantri Matru Vandana Yojana (PMMVY)	https://pmmvy.wcd.gov.in/?utm_source=chatgpt.com
+47	Beti Bachao Beti Padhao Scheme	https://wcd.gov.in/?utm_source=chatgpt.com
+48	POSHAN Abhiyaan	https://poshanabhiyaan.gov.in/?utm_source=chatgpt.com
+49	Namami Gange Programme	https://nmcg.nic.in/?utm_source=chatgpt.com
+50	Atal Bhujal Yojana	https://ataljal.mowr.gov.in/?utm_source=chatgpt.com
